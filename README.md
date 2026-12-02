@@ -1,4 +1,4 @@
-Code developed to operate a Mueller Matrix Microscope, May - August, 2026. 
+Code developed to operate a Mueller Matrix Microscope, May 2026 - . 
 
 Mueller matrices are a powerful tool for demonstrating how thin film materials
 affect the polarization states as light passes through the material. 
